@@ -1,0 +1,13 @@
+{
+  "vector_db": "ChromaDB (PersistentClient, HNSW, cosine)",
+  "embedding_model": "BAAI/bge-m3",
+  "embedding_model_url": "https://huggingface.co/BAAI/bge-m3",
+  "embedding_dim": 1024,
+  "text_splitter": "LangChain RecursiveCharacterTextSplitter",
+  "chunk_size": 800,
+  "chunk_overlap": 120,
+  "num_documents": 30,
+  "num_chunks": 677,
+  "build_time_sec": 33.433,
+  "knowledge_base": "Aethelgard Colony (переименованный Stardew Valley)"
+}

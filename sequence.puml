@@ -1,0 +1,44 @@
+@startuml
+title Задание 7: Автоматическая оценка покрытия RAG-бота
+
+actor       "evaluate.py"    as EVAL
+participant "RAGPipeline"    as RAG
+participant "Retriever\n(ChromaDB)" as RET
+participant "LLM\n(llama3.1)" as LLM
+participant "QueryLogger"    as LOG
+database    "logs/queries.jsonl" as JSONL
+database    "logs/evaluation_*.json" as REPORT
+
+== Инициализация ==
+EVAL -> RAG : RAGPipeline(llm, db_dir, log_file, security_mode=False)
+RAG -> RET  : Retriever(db_dir, BAAI/bge-m3)
+RET --> RAG : 677 чанков загружено
+RAG -> LOG  : QueryLogger("logs/queries.jsonl")
+
+== Цикл оценки (13 вопросов) ==
+loop для каждого вопроса из golden_questions.txt
+    EVAL -> RAG   : pipeline.ask(question)
+    RAG  -> RET   : search(question, top_k=3, threshold=0.15)
+    RET --> RAG   : [chunk1, chunk2, chunk3]
+    RAG  -> LLM   : chat(messages)
+    LLM --> RAG   : answer (текст ответа)
+    RAG  -> LOG   : logger.log(response)
+    LOG  -> JSONL : append JSON-строку
+    RAG --> EVAL  : RAGResponse
+
+    EVAL -> EVAL  : evaluate_response(answer, num_chunks, expected)
+    note right
+      found = (no "нет информации" AND chunks>0 AND len>=80)
+      correct = (found == expected)
+    end note
+end
+
+== Итоговый отчёт ==
+EVAL -> EVAL   : print_summary(results)
+EVAL -> REPORT : save_eval_report(results, model, timestamp)
+EVAL -> LOG    : analyze_logs()
+LOG  -> JSONL  : read_all()
+JSONL --> LOG  : [все записи]
+LOG --> EVAL   : stats (coverage, top sources, empty queries)
+
+@enduml
