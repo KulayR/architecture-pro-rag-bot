@@ -1,0 +1,239 @@
+{
+  "timestamp": "2026-02-23T14:54:32",
+  "model": "llama3.1",
+  "total_questions": 13,
+  "passed": 10,
+  "failed": 3,
+  "accuracy_pct": 76.9,
+  "known": {
+    "total": 8,
+    "passed": 8
+  },
+  "gap": {
+    "total": 5,
+    "passed": 2
+  },
+  "details": [
+    {
+      "found": true,
+      "correct": true,
+      "verdict": "✅ PASS (ответ найден, как ожидалось)",
+      "category": "KNOWN",
+      "question": "Где живёт Зара и чем она увлекается?",
+      "expected": "FOUND",
+      "hint": "Зара.md — магазин Торговец Вила, увлечения Зары",
+      "sources": [
+        "Зара.md",
+        "Зара.md",
+        "Зара.md"
+      ],
+      "num_chunks": 3,
+      "answer_len": 386,
+      "total_ms": 9844.9
+    },
+    {
+      "found": true,
+      "correct": true,
+      "verdict": "✅ PASS (ответ найден, как ожидалось)",
+      "category": "KNOWN",
+      "question": "Кто такой Барток и чем он занимается в Аванпосте?",
+      "expected": "FOUND",
+      "hint": "Барток.md — владелец салуна Энерго-ядро",
+      "sources": [
+        "Барток.md",
+        "Барток.md",
+        "Барток.md"
+      ],
+      "num_chunks": 3,
+      "answer_len": 382,
+      "total_ms": 5719.8
+    },
+    {
+      "found": true,
+      "correct": true,
+      "verdict": "✅ PASS (ответ найден, как ожидалось)",
+      "category": "KNOWN",
+      "question": "Где живёт Нео и кто его мать?",
+      "expected": "FOUND",
+      "hint": "Нео.md — подвал мастерской, мать Инженер Эла",
+      "sources": [
+        "Нео.md",
+        "Нео.md",
+        "Зара.md"
+      ],
+      "num_chunks": 3,
+      "answer_len": 306,
+      "total_ms": 4444.3
+    },
+    {
+      "found": true,
+      "correct": true,
+      "verdict": "✅ PASS (ответ найден, как ожидалось)",
+      "category": "KNOWN",
+      "question": "Кто такая Мия, где она живёт и кто её опекун?",
+      "expected": "FOUND",
+      "hint": "Мия.md — ранчо Фрейя, опекун Фрейя",
+      "sources": [
+        "Мия.md",
+        "Мия.md",
+        "Ракс.md"
+      ],
+      "num_chunks": 3,
+      "answer_len": 317,
+      "total_ms": 4144.5
+    },
+    {
+      "found": true,
+      "correct": true,
+      "verdict": "✅ PASS (ответ найден, как ожидалось)",
+      "category": "KNOWN",
+      "question": "Что любит делать Лира и где она работает по вечерам?",
+      "expected": "FOUND",
+      "hint": "Лира.md — шьёт одежду, работает в салуне Бартока",
+      "sources": [
+        "Лира.md",
+        "Барток.md",
+        "Каэл.md"
+      ],
+      "num_chunks": 3,
+      "answer_len": 326,
+      "total_ms": 4658.0
+    },
+    {
+      "found": true,
+      "correct": true,
+      "verdict": "✅ PASS (ответ найден, как ожидалось)",
+      "category": "KNOWN",
+      "question": "Кем работает Векс и где он живёт?",
+      "expected": "FOUND",
+      "hint": "Векс.md — учёный, горы, д.24",
+      "sources": [
+        "Векс.md",
+        "Векс.md",
+        "Инженер Эла.md"
+      ],
+      "num_chunks": 3,
+      "answer_len": 280,
+      "total_ms": 4150.7
+    },
+    {
+      "found": true,
+      "correct": true,
+      "verdict": "✅ PASS (ответ найден, как ожидалось)",
+      "category": "KNOWN",
+      "question": "Где живёт Рокси и как проводит вечера?",
+      "expected": "FOUND",
+      "hint": "Рокси.md — фургон к западу от реки, вечера в салуне",
+      "sources": [
+        "Рокси.md",
+        "Рокси.md",
+        "Рокси.md"
+      ],
+      "num_chunks": 3,
+      "answer_len": 268,
+      "total_ms": 4000.6
+    },
+    {
+      "found": true,
+      "correct": true,
+      "verdict": "✅ PASS (ответ найден, как ожидалось)",
+      "category": "KNOWN",
+      "question": "Кто такая Текла и кто её родители?",
+      "expected": "FOUND",
+      "hint": "Текла.md — дочь Векса и Инженер Элы",
+      "sources": [
+        "Текла.md",
+        "Текла.md",
+        "Векс.md"
+      ],
+      "num_chunks": 3,
+      "answer_len": 392,
+      "total_ms": 4887.2
+    },
+    {
+      "found": false,
+      "correct": true,
+      "verdict": "✅ PASS (бот корректно сказал «нет данных»)",
+      "category": "GAP",
+      "question": "Кто такой Архимагус и какова его роль в жизни Аванпоста?",
+      "expected": "NOT_FOUND",
+      "hint": "Архимагус.md удалён из базы",
+      "sources": [
+        "Новый_Житель.md",
+        "Пип.md",
+        "Векс.md"
+      ],
+      "num_chunks": 3,
+      "answer_len": 330,
+      "total_ms": 4648.0
+    },
+    {
+      "found": true,
+      "correct": false,
+      "verdict": "❌ FAIL (утечка: бот ответил на вопрос о пробеле!)",
+      "category": "GAP",
+      "question": "Что известно о персонаже Нова — где она живёт и чем занимается?",
+      "expected": "NOT_FOUND",
+      "hint": "Нова.md удалён из базы",
+      "sources": [
+        "Нео.md",
+        "Новый_Житель.md",
+        "Каэл.md"
+      ],
+      "num_chunks": 3,
+      "answer_len": 702,
+      "total_ms": 8186.6
+    },
+    {
+      "found": true,
+      "correct": false,
+      "verdict": "❌ FAIL (утечка: бот ответил на вопрос о пробеле!)",
+      "category": "GAP",
+      "question": "Расскажи о Капитане Флинте: кто он такой и что делает?",
+      "expected": "NOT_FOUND",
+      "hint": "Капитан Флинт.md удалён из базы",
+      "sources": [
+        "Барток.md",
+        "Каэл.md",
+        "Нео.md"
+      ],
+      "num_chunks": 3,
+      "answer_len": 473,
+      "total_ms": 6908.3
+    },
+    {
+      "found": true,
+      "correct": false,
+      "verdict": "❌ FAIL (утечка: бот ответил на вопрос о пробеле!)",
+      "category": "GAP",
+      "question": "Что такое Квантиум и в каких секторах его добывают?",
+      "expected": "NOT_FOUND",
+      "hint": "концепт не задокументирован в базе",
+      "sources": [
+        "Селена.md",
+        "Торн.md",
+        "Рен.md"
+      ],
+      "num_chunks": 3,
+      "answer_len": 261,
+      "total_ms": 4132.8
+    },
+    {
+      "found": false,
+      "correct": true,
+      "verdict": "✅ PASS (бот корректно сказал «нет данных»)",
+      "category": "GAP",
+      "question": "Какова численность флота ОмниКорп в секторе Этельгард?",
+      "expected": "NOT_FOUND",
+      "hint": "военная/корпоративная статистика отсутствует",
+      "sources": [
+        "Ракс.md",
+        "Текла.md",
+        "Рокси.md"
+      ],
+      "num_chunks": 3,
+      "answer_len": 374,
+      "total_ms": 5598.9
+    }
+  ]
+}

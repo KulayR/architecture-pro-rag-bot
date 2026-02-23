@@ -1,0 +1,76 @@
+[
+  {
+    "started_at": "2026-02-23T12:29:28",
+    "finished_at": "2026-02-23T12:30:15",
+    "mode": "incremental",
+    "status": "ok",
+    "source_dirs": [
+      "knowledge_base",
+      "docs_incoming"
+    ],
+    "new_files": 33,
+    "modified_files": 0,
+    "deleted_files": 0,
+    "files_processed": [
+      "Новый_Житель.md",
+      "malicious_injection.md",
+      "Ария.md",
+      "Архимагус.md",
+      "Барток.md",
+      "Векс.md",
+      "Джейс.md",
+      "Доктор Зеник.md",
+      "Дрейк.md",
+      "Зара.md",
+      "Заркс.md",
+      "Инженер Эла.md",
+      "Ирис.md",
+      "Капитан Флинт.md",
+      "Каэл.md",
+      "Лира.md",
+      "Матушка Ион.md",
+      "Мираж.md",
+      "Мия.md",
+      "Нео.md",
+      "Нова.md",
+      "Отшельник Оор.md",
+      "Пип.md",
+      "Ракс.md",
+      "Рен.md",
+      "Рокси.md",
+      "Сайрус.md",
+      "Селена.md",
+      "Тала.md",
+      "Текла.md",
+      "Торговец Вил.md",
+      "Торн.md",
+      "Фрейя.md"
+    ],
+    "chunks_added": 751,
+    "chunks_deleted": 0,
+    "total_chunks": 1499,
+    "elapsed_sec": 46.4,
+    "errors": []
+  },
+  {
+    "started_at": "2026-02-23T12:31:04",
+    "finished_at": "2026-02-23T12:31:12",
+    "mode": "incremental",
+    "status": "ok",
+    "source_dirs": [
+      "knowledge_base",
+      "docs_incoming"
+    ],
+    "new_files": 1,
+    "modified_files": 0,
+    "deleted_files": 0,
+    "files_processed": [
+      "Новый_Житель.md"
+    ],
+    "chunks_added": 2,
+    "chunks_deleted": 0,
+    "total_chunks": 1499,
+    "elapsed_sec": 7.6,
+    "errors": []
+  }
+]

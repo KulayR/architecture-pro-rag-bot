@@ -1,0 +1,88 @@
+```plantuml
+@startuml
+!theme plain
+skinparam backgroundColor #FAFAFA
+skinparam componentStyle rectangle
+skinparam ArrowColor #555555
+skinparam defaultFontName Arial
+
+title Автоматическое обновление векторного индекса RAG-бота\nAethelgard Colony Knowledge Bot
+
+'--- ИСТОЧНИКИ ДАННЫХ ---
+package "Источники данных" as Sources #LightBlue {
+  [knowledge_base/\n(основная БД)] as KB
+  [docs_incoming/\n(входящие файлы)] as INC
+  note right of INC
+    Пополняется из:
+    · S3 sync / git pull
+    · RSS / API feed
+    · Confluence export
+    · Ручная загрузка
+  end note
+}
+
+'--- СКРИПТ ОБНОВЛЕНИЯ ---
+package "update_index.py" as Script #LightYellow {
+  [1. Scan\n(сканирование файлов)] as Scan
+  [2. Diff\n(новые / изм. / удал.)] as Diff
+  [3. Chunk\nRecursiveCharacterTextSplitter] as Chunk
+  [4. Embed\nBAAI/bge-m3] as Embed
+  [5. ChromaDB ops\nadd / delete chunks] as DBOps
+}
+
+'--- ХРАНИЛИЩЕ ---
+package "Хранилище" as Storage #LightGreen {
+  database "ChromaDB\n(chroma_db/)" as ChromaDB
+  file "index_state.json\n(хеши файлов)" as State
+}
+
+'--- ЛОГИ ---
+package "Логи" as Logs #LightPink {
+  file "update.log\n(текстовый)" as TxtLog
+  file "update_history.json\n(JSON история)" as JsonLog
+  file "cron.log\n(stdout cron)" as CronLog
+}
+
+'--- ПЛАНИРОВЩИК ---
+package "Планировщик" as Scheduler #LightGray {
+  [cron\n0 6 * * *\n(ежедневно в 06:00)] as Cron
+  [cron_setup.sh\n(install/remove/show)] as CronSetup
+}
+
+'--- RAG PIPELINE ---
+package "RAG Pipeline (inference)" as RAG #Lavender {
+  [rag_pipeline.py\n+ security_filter.py] as Pipeline
+  [Пользователь / Telegram Bot] as User
+}
+
+'--- СВЯЗИ ---
+Cron --> Script : запускает
+CronSetup --> Cron : настраивает
+
+KB --> Scan
+INC --> Scan
+Scan --> Diff
+Diff --> State : читает предыдущее состояние
+Diff --> Chunk : новые/изменённые файлы
+Chunk --> Embed : чанки текста
+Embed --> DBOps : векторы
+DBOps --> ChromaDB : add / delete
+DBOps --> State : обновляет хеши и chunk_ids
+INC ..> KB : копируется после индексации
+
+Script --> TxtLog : пишет лог
+Script --> JsonLog : пишет историю
+Cron --> CronLog : stdout/stderr
+
+ChromaDB --> Pipeline : semantic search
+User --> Pipeline : запросы
+Pipeline --> User : ответы
+
+'--- ЛЕГЕНДА ---
+note bottom of Storage
+  index_state.json:
+  { "path": { "hash": "...",
+    "chunk_ids": [...] } }
+end note
+
+@enduml

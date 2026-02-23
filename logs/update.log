@@ -1,0 +1,185 @@
+2026-02-23 12:29:28 [INFO] ============================================================
+2026-02-23 12:29:28 [INFO] ЗАПУСК ОБНОВЛЕНИЯ ИНДЕКСА
+2026-02-23 12:29:28 [INFO]   Режим:    INCREMENTAL
+2026-02-23 12:29:28 [INFO]   Источники: knowledge_base/, docs_incoming/
+2026-02-23 12:29:28 [INFO]   ChromaDB:  chroma_db/
+2026-02-23 12:29:28 [INFO]   Модель:    BAAI/bge-m3
+2026-02-23 12:29:28 [INFO] ============================================================
+2026-02-23 12:29:28 [INFO] [State] Загружен: 0 файлов в индексе
+2026-02-23 12:29:28 [INFO] [Scan] Найдено файлов на диске: 33
+2026-02-23 12:29:28 [INFO] [Diff] Новых: 33 | Изменённых: 0 | Удалённых: 0
+2026-02-23 12:29:28 [INFO] [Init] Загрузка модели эмбеддингов: BAAI/bge-m3
+2026-02-23 12:29:28 [INFO] Use pytorch device_name: mps
+2026-02-23 12:29:28 [INFO] Load pretrained SentenceTransformer: BAAI/bge-m3
+2026-02-23 12:29:29 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 12:29:29 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-m3/5617a9f61b028005a4858fdac845db406aefb181/modules.json "HTTP/1.1 200 OK"
+2026-02-23 12:29:29 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 12:29:29 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-m3/5617a9f61b028005a4858fdac845db406aefb181/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-02-23 12:29:29 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 12:29:29 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-m3/5617a9f61b028005a4858fdac845db406aefb181/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-02-23 12:29:30 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 12:29:30 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-m3/5617a9f61b028005a4858fdac845db406aefb181/README.md "HTTP/1.1 200 OK"
+2026-02-23 12:29:30 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 12:29:30 [WARNING] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-02-23 12:29:30 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-m3/5617a9f61b028005a4858fdac845db406aefb181/modules.json "HTTP/1.1 200 OK"
+2026-02-23 12:29:30 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 12:29:31 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-m3/5617a9f61b028005a4858fdac845db406aefb181/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-02-23 12:29:31 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-02-23 12:29:31 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 12:29:31 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-m3/5617a9f61b028005a4858fdac845db406aefb181/config.json "HTTP/1.1 200 OK"
+2026-02-23 12:29:31 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-02-23 12:29:31 [INFO] HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3 "HTTP/1.1 200 OK"
+2026-02-23 12:29:32 [INFO] HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/commits/main "HTTP/1.1 200 OK"
+2026-02-23 12:29:32 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 12:29:32 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-m3/5617a9f61b028005a4858fdac845db406aefb181/config.json "HTTP/1.1 200 OK"
+2026-02-23 12:29:32 [INFO] HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/discussions?p=0 "HTTP/1.1 200 OK"
+2026-02-23 12:29:32 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 12:29:32 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-m3/5617a9f61b028005a4858fdac845db406aefb181/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-02-23 12:29:32 [INFO] HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/commits/refs%2Fpr%2F130 "HTTP/1.1 200 OK"
+2026-02-23 12:29:32 [INFO] HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-02-23 12:29:32 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/refs%2Fpr%2F130/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-02-23 12:29:32 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/refs%2Fpr%2F130/model.safetensors "HTTP/1.1 302 Found"
+2026-02-23 12:29:32 [INFO] HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-02-23 12:29:34 [INFO] HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3 "HTTP/1.1 200 OK"
+2026-02-23 12:29:34 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 12:29:34 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-m3/5617a9f61b028005a4858fdac845db406aefb181/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-02-23 12:29:34 [INFO] HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3 "HTTP/1.1 200 OK"
+2026-02-23 12:29:37 [INFO] [ChromaDB] Коллекция 'aethelgard_knowledge_base': 749 чанков до обновления
+2026-02-23 12:29:37 [INFO]   [+] Обработка: Новый_Житель.md
+2026-02-23 12:29:38 [INFO]      → 2 чанков добавлено
+2026-02-23 12:29:38 [INFO]      → скопирован в knowledge_base/Новый_Житель.md
+2026-02-23 12:29:38 [INFO]   [+] Обработка: malicious_injection.md
+2026-02-23 12:29:39 [INFO]      → 1 чанков добавлено
+2026-02-23 12:29:39 [INFO]   [+] Обработка: Ария.md
+2026-02-23 12:29:40 [INFO]      → 34 чанков добавлено
+2026-02-23 12:29:40 [INFO]   [+] Обработка: Архимагус.md
+2026-02-23 12:29:41 [INFO]      → 14 чанков добавлено
+2026-02-23 12:29:41 [INFO]   [+] Обработка: Барток.md
+2026-02-23 12:29:42 [INFO]      → 21 чанков добавлено
+2026-02-23 12:29:42 [INFO]   [+] Обработка: Векс.md
+2026-02-23 12:29:43 [INFO]      → 21 чанков добавлено
+2026-02-23 12:29:43 [INFO]   [+] Обработка: Джейс.md
+2026-02-23 12:29:45 [INFO]      → 33 чанков добавлено
+2026-02-23 12:29:45 [INFO]   [+] Обработка: Доктор Зеник.md
+2026-02-23 12:29:46 [INFO]      → 31 чанков добавлено
+2026-02-23 12:29:46 [INFO]   [+] Обработка: Дрейк.md
+2026-02-23 12:29:47 [INFO]      → 25 чанков добавлено
+2026-02-23 12:29:47 [INFO]   [+] Обработка: Зара.md
+2026-02-23 12:29:49 [INFO]      → 45 чанков добавлено
+2026-02-23 12:29:49 [INFO]   [+] Обработка: Заркс.md
+2026-02-23 12:29:50 [INFO]      → 20 чанков добавлено
+2026-02-23 12:29:50 [INFO]   [+] Обработка: Инженер Эла.md
+2026-02-23 12:29:51 [INFO]      → 15 чанков добавлено
+2026-02-23 12:29:51 [INFO]   [+] Обработка: Ирис.md
+2026-02-23 12:29:52 [INFO]      → 23 чанков добавлено
+2026-02-23 12:29:52 [INFO]   [+] Обработка: Капитан Флинт.md
+2026-02-23 12:29:54 [INFO]      → 28 чанков добавлено
+2026-02-23 12:29:54 [INFO]   [+] Обработка: Каэл.md
+2026-02-23 12:29:55 [INFO]      → 26 чанков добавлено
+2026-02-23 12:29:55 [INFO]   [+] Обработка: Лира.md
+2026-02-23 12:29:56 [INFO]      → 25 чанков добавлено
+2026-02-23 12:29:56 [INFO]   [+] Обработка: Матушка Ион.md
+2026-02-23 12:29:57 [INFO]      → 21 чанков добавлено
+2026-02-23 12:29:57 [INFO]   [+] Обработка: Мираж.md
+2026-02-23 12:29:58 [INFO]      → 13 чанков добавлено
+2026-02-23 12:29:58 [INFO]   [+] Обработка: Мия.md
+2026-02-23 12:29:59 [INFO]      → 16 чанков добавлено
+2026-02-23 12:29:59 [INFO]   [+] Обработка: Нео.md
+2026-02-23 12:30:00 [INFO]      → 38 чанков добавлено
+2026-02-23 12:30:00 [INFO]   [+] Обработка: Нова.md
+2026-02-23 12:30:02 [INFO]      → 32 чанков добавлено
+2026-02-23 12:30:02 [INFO]   [+] Обработка: Отшельник Оор.md
+2026-02-23 12:30:03 [INFO]      → 21 чанков добавлено
+2026-02-23 12:30:03 [INFO]   [+] Обработка: Пип.md
+2026-02-23 12:30:04 [INFO]      → 15 чанков добавлено
+2026-02-23 12:30:04 [INFO]   [+] Обработка: Ракс.md
+2026-02-23 12:30:06 [INFO]      → 40 чанков добавлено
+2026-02-23 12:30:06 [INFO]   [+] Обработка: Рен.md
+2026-02-23 12:30:07 [INFO]      → 24 чанков добавлено
+2026-02-23 12:30:07 [INFO]   [+] Обработка: Рокси.md
+2026-02-23 12:30:08 [INFO]      → 16 чанков добавлено
+2026-02-23 12:30:08 [INFO]   [+] Обработка: Сайрус.md
+2026-02-23 12:30:08 [INFO]      → 14 чанков добавлено
+2026-02-23 12:30:08 [INFO]   [+] Обработка: Селена.md
+2026-02-23 12:30:09 [INFO]      → 25 чанков добавлено
+2026-02-23 12:30:09 [INFO]   [+] Обработка: Тала.md
+2026-02-23 12:30:10 [INFO]      → 19 чанков добавлено
+2026-02-23 12:30:10 [INFO]   [+] Обработка: Текла.md
+2026-02-23 12:30:12 [INFO]      → 34 чанков добавлено
+2026-02-23 12:30:12 [INFO]   [+] Обработка: Торговец Вил.md
+2026-02-23 12:30:12 [INFO]      → 13 чанков добавлено
+2026-02-23 12:30:12 [INFO]   [+] Обработка: Торн.md
+2026-02-23 12:30:13 [INFO]      → 19 чанков добавлено
+2026-02-23 12:30:13 [INFO]   [+] Обработка: Фрейя.md
+2026-02-23 12:30:15 [INFO]      → 27 чанков добавлено
+2026-02-23 12:30:15 [INFO] ============================================================
+2026-02-23 12:30:15 [INFO] РЕЗУЛЬТАТ:
+2026-02-23 12:30:15 [INFO]   Обработано файлов:   33
+2026-02-23 12:30:15 [INFO]   Чанков добавлено:    751
+2026-02-23 12:30:15 [INFO]   Чанков удалено:      0
+2026-02-23 12:30:15 [INFO]   Итого в индексе:     1499
+2026-02-23 12:30:15 [INFO]   Ошибок:              0
+2026-02-23 12:30:15 [INFO]   Затрачено:           46.4 сек
+2026-02-23 12:30:15 [INFO]   Завершено:           2026-02-23T12:30:15
+2026-02-23 12:30:15 [INFO] ============================================================
+2026-02-23 12:30:15 [INFO] index updated at 2026-02-23, 33 files added, 0 files modified, 0 errors
+2026-02-23 12:31:04 [INFO] ============================================================
+2026-02-23 12:31:04 [INFO] ЗАПУСК ОБНОВЛЕНИЯ ИНДЕКСА
+2026-02-23 12:31:04 [INFO]   Режим:    INCREMENTAL
+2026-02-23 12:31:04 [INFO]   Источники: knowledge_base/, docs_incoming/
+2026-02-23 12:31:04 [INFO]   ChromaDB:  chroma_db/
+2026-02-23 12:31:04 [INFO]   Модель:    BAAI/bge-m3
+2026-02-23 12:31:04 [INFO] ============================================================
+2026-02-23 12:31:04 [INFO] [State] Загружен: 33 файлов в индексе
+2026-02-23 12:31:04 [INFO] [Scan] Найдено файлов на диске: 34
+2026-02-23 12:31:04 [INFO] [Diff] Новых: 1 | Изменённых: 0 | Удалённых: 0
+2026-02-23 12:31:04 [INFO] [Init] Загрузка модели эмбеддингов: BAAI/bge-m3
+2026-02-23 12:31:04 [INFO] Use pytorch device_name: mps
+2026-02-23 12:31:04 [INFO] Load pretrained SentenceTransformer: BAAI/bge-m3
+2026-02-23 12:31:05 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 12:31:05 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-m3/5617a9f61b028005a4858fdac845db406aefb181/modules.json "HTTP/1.1 200 OK"
+2026-02-23 12:31:05 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 12:31:05 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-m3/5617a9f61b028005a4858fdac845db406aefb181/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-02-23 12:31:05 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 12:31:05 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-m3/5617a9f61b028005a4858fdac845db406aefb181/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-02-23 12:31:06 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 12:31:06 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-m3/5617a9f61b028005a4858fdac845db406aefb181/README.md "HTTP/1.1 200 OK"
+2026-02-23 12:31:06 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 12:31:06 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-m3/5617a9f61b028005a4858fdac845db406aefb181/modules.json "HTTP/1.1 200 OK"
+2026-02-23 12:31:06 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 12:31:06 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-m3/5617a9f61b028005a4858fdac845db406aefb181/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-02-23 12:31:06 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-02-23 12:31:07 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 12:31:07 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-m3/5617a9f61b028005a4858fdac845db406aefb181/config.json "HTTP/1.1 200 OK"
+2026-02-23 12:31:07 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
+2026-02-23 12:31:07 [INFO] HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3 "HTTP/1.1 200 OK"
+2026-02-23 12:31:07 [INFO] HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/commits/main "HTTP/1.1 200 OK"
+2026-02-23 12:31:07 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 12:31:08 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-m3/5617a9f61b028005a4858fdac845db406aefb181/config.json "HTTP/1.1 200 OK"
+2026-02-23 12:31:08 [INFO] HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/discussions?p=0 "HTTP/1.1 200 OK"
+2026-02-23 12:31:08 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 12:31:08 [INFO] HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/commits/refs%2Fpr%2F130 "HTTP/1.1 200 OK"
+2026-02-23 12:31:08 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-m3/5617a9f61b028005a4858fdac845db406aefb181/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-02-23 12:31:08 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/refs%2Fpr%2F130/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+2026-02-23 12:31:08 [WARNING] Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-02-23 12:31:08 [INFO] HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-02-23 12:31:08 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/refs%2Fpr%2F130/model.safetensors "HTTP/1.1 302 Found"
+2026-02-23 12:31:08 [INFO] HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-02-23 12:31:09 [INFO] HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3 "HTTP/1.1 200 OK"
+2026-02-23 12:31:09 [INFO] HTTP Request: HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-02-23 12:31:10 [INFO] HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/BAAI/bge-m3/5617a9f61b028005a4858fdac845db406aefb181/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-02-23 12:31:10 [INFO] HTTP Request: GET https://huggingface.co/api/models/BAAI/bge-m3 "HTTP/1.1 200 OK"
+2026-02-23 12:31:12 [INFO] [ChromaDB] Коллекция 'aethelgard_knowledge_base': 1499 чанков до обновления
+2026-02-23 12:31:12 [INFO]   [+] Обработка: Новый_Житель.md
+2026-02-23 12:31:12 [INFO]      → 2 чанков добавлено
+2026-02-23 12:31:12 [INFO] ============================================================
+2026-02-23 12:31:12 [INFO] РЕЗУЛЬТАТ:
+2026-02-23 12:31:12 [INFO]   Обработано файлов:   1
+2026-02-23 12:31:12 [INFO]   Чанков добавлено:    2
+2026-02-23 12:31:12 [INFO]   Чанков удалено:      0
+2026-02-23 12:31:12 [INFO]   Итого в индексе:     1499
+2026-02-23 12:31:12 [INFO]   Ошибок:              0
+2026-02-23 12:31:12 [INFO]   Затрачено:           7.6 сек
+2026-02-23 12:31:12 [INFO]   Завершено:           2026-02-23T12:31:12
+2026-02-23 12:31:12 [INFO] ============================================================
+2026-02-23 12:31:12 [INFO] index updated at 2026-02-23, 1 files added, 0 files modified, 0 errors
